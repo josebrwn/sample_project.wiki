@@ -14,3 +14,15 @@ If you are running flask from **python** this is all you need. If you are runnin
 export FLASK_APP=your_app_name.py  
 flask run  
 ```
+
+To quickly check your flask settings try:
+
+```bash
+env | grep "FLASK"
+```
+
+And to unset them, use `unset`:
+
+```bash
+unset FLASK_APP
+```
