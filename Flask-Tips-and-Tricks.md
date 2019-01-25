@@ -1,18 +1,16 @@
-## Restarting Flask Server
+## Restarting Flask Server While Making Code Changes
 
-If you are developing in Flask and need to restart the server repeatedly as you develop, here's an easy trick to make that possible:
+If you are developing in **flask** and need to restart the server repeatedly as you develop, here's an easy trick to make that possible:
 
-```
-export FLASK_ENV=development 
-export FLASK_DEBUG=1    
+```bash
+export FLASK_ENV=development # verbose error messaging
+export FLASK_DEBUG=1    # restarts server upon code changes
 python3 your_app_name.py   
 ```
 
-The first command gives you verbose error messaging, and the second restarts the server with every code change. Neat!
+If you are running flask from **python** this is all you need. If you are running standalone flask you can also do this:
 
-If you are running flask from python3 this is all you need to do but if you are running flask instead you can also do this:
-
-```
+```bash
 export FLASK_APP=your_app_name.py  
 flask run  
 ```
